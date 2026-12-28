@@ -1,3 +1,5 @@
+# Programa para comparar dois números inteiros
+
 numero1 = int(input("Introduz um número: "))
 numero2 = int(input("Introduz outro número: "))
 
